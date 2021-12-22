@@ -67,8 +67,10 @@ Now, I want to allow my users to view and delete their token. Let's first add a 
 // pages/blog/login.jsx
 export default function Login(newUserToken) {
   return (
-    <button onClick={() => setCookie("token", newUserToken, {path: "/"})}>Login!</button>
-    <p> See your cookie: {cookies.token}</p>
+    <>
+      <button onClick={() => setCookie("token", newUserToken, {path: "/"})}>Login!</button>
+      <p> See your cookie: {cookies.token}</p>
+    </>
   )
 }
 ```
@@ -79,9 +81,11 @@ Now, that's add a button to allow a user to delete their cookie:
 // pages/blog/login.jsx
 export default function Login(newUserToken) {
   return (
-    <button onClick={() => setCookie("token", newUserToken, {path: "/"})}>Login!</button>
-    <p> See your cookie: {cookies.token}</p>
-    <button onClick={() => removeCookie("token", {path: "/"})}>Login!</button>
+    <>
+      <button onClick={() => setCookie("token", newUserToken, {path: "/"})}>Login!</button>
+      <p> See your cookie: {cookies.token}</p>
+      <button onClick={() => removeCookie("token", {path: "/"})}>Login!</button>
+    </>
   )
 }
 ```
