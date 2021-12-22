@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Making an authentication app
 
 For this app, we'll assume that backend is done for us, and we'll just be using react-cookie to set cookies.
